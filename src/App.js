@@ -1,5 +1,5 @@
 import './App.css';
-import BasicEvents from './Basic-Events/BasicEvents.js';
+import BasicEvents from './components/BasicEvents.js';
 function App() {
   return (
     <div className="App">
